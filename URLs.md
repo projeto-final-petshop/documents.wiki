@@ -1,16 +1,21 @@
 * **URL**: http://localhost:8081/api/petshop + base path
 
-| Método | Base path             | Permissão    |
-|:-------|:----------------------|:-------------|
-| POST   | /auth/token           | permitAll    |
-| POST   | /auth/login           | permitAll    |
-| POST   | /users/register       | permitAll    |
-| GET    | /users/list           | Autenticated |
-| GET    | /users/search/{id}    | Autenticated |
-| PUT    | /users/update/{id}    | Autenticated |
-| DELETE | /users/delete/{id}    | Autenticated |
-| POST   | /services/register    | Autenticated |
-| GET    | /services/list        | Autenticated |
-| GET    | /services/search/{id} | Autenticated |
-| PUT    | /services/update/{id} | Autenticated |
-| DELETE | /services/delete/{id} | Autenticated |
+| Método | Base path       | Permissão    |
+|:-------|:----------------|:-------------|
+| POST   | /auth/token     | permitAll    |
+| POST   | /auth/login     | permitAll    |
+| POST   | /users          | permitAll    |
+| GET    | /users          | Autenticated |
+| GET    | /users/{id}     | Autenticated |
+| PUT    | /users/{id}     | Autenticated |
+| DELETE | /users/{id}     | Autenticated |
+| POST   | /services       | Autenticated |
+| GET    | /services       | Autenticated |
+| GET    | /services/{id}  | Autenticated |
+| PUT    | /services/{id}  | Autenticated |
+| DELETE | /services/{id}  | Autenticated |
+| POST   | /customers      | Autenticated |
+| GET    | /customers      | Autenticated |
+| GET    | /customers/{id} | Autenticated |
+| PUT    | /customers/{id} | Autenticated |
+| DELETE | /customers/{id} | Autenticated |
