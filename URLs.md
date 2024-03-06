@@ -1,21 +1,21 @@
 * **URL**: http://localhost:8081/api/petshop + base path
 
-| Método | Base path       | Permissão    |
-|:-------|:----------------|:-------------|
-| POST   | /auth/token     | permitAll    |
-| POST   | /auth/login     | permitAll    |
-| POST   | /users          | permitAll    |
-| GET    | /users          | Autenticated |
-| GET    | /users/{id}     | Autenticated |
-| PUT    | /users/{id}     | Autenticated |
-| DELETE | /users/{id}     | Autenticated |
-| POST   | /services       | Autenticated |
-| GET    | /services       | Autenticated |
-| GET    | /services/{id}  | Autenticated |
-| PUT    | /services/{id}  | Autenticated |
-| DELETE | /services/{id}  | Autenticated |
-| POST   | /customers      | Autenticated |
-| GET    | /customers      | Autenticated |
-| GET    | /customers/{id} | Autenticated |
-| PUT    | /customers/{id} | Autenticated |
-| DELETE | /customers/{id} | Autenticated |
+| Método | Base path       | Permissão    | CRUD          |
+|:-------|:----------------|:-------------|:--------------|
+| POST   | /auth/token     | permitAll    |               |
+| POST   | /auth/login     | permitAll    |               |
+| POST   | /users          | permitAll    | Cadastrar     |
+| GET    | /users          | Autenticated | Listar todos  | 
+| GET    | /users/{id}     | Autenticated | Buscar por ID |
+| PUT    | /users/{id}     | Autenticated | Atualizar     |
+| DELETE | /users/{id}     | Autenticated | Excluir       |
+| POST   | /services       | Autenticated | Cadastrar     |
+| GET    | /services       | Autenticated | Listar todos  |
+| GET    | /services/{id}  | Autenticated | Buscar por ID |
+| PUT    | /services/{id}  | Autenticated | Atualizar     |
+| DELETE | /services/{id}  | Autenticated | Excluir       |
+| POST   | /customers      | Autenticated | Cadastrar     |
+| GET    | /customers      | Autenticated | Listar todos  |
+| GET    | /customers/{id} | Autenticated | Buscar por ID |
+| PUT    | /customers/{id} | Autenticated | Atualizar     |
+| DELETE | /customers/{id} | Autenticated | Excluir       |
