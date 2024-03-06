@@ -14,8 +14,14 @@
 | GET    | /services/{id}  | Autenticated | Buscar por ID       |
 | PUT    | /services/{id}  | Autenticated | Atualizar           |
 | DELETE | /services/{id}  | Autenticated | Excluir             |
+
+* Implementação futura
+
+| Método | Base path       | Permissão    | CRUD                |
+|:-------|:----------------|:-------------|:--------------------|
 | POST   | /customers      | Autenticated | Cadastrar           |
 | GET    | /customers      | Autenticated | Listar todos        |
 | GET    | /customers/{id} | Autenticated | Buscar por ID       |
 | PUT    | /customers/{id} | Autenticated | Atualizar           |
 | DELETE | /customers/{id} | Autenticated | Excluir             |
+
