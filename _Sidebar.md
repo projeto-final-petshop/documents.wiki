@@ -4,3 +4,4 @@
 4. [URL's](https://github.com/projeto-final-petshop/documents/wiki/URLs)
 5. [From to ...](https://github.com/projeto-final-petshop/documents/wiki/From-To)
 6. [Spring Security](https://github.com/projeto-final-petshop/documents/wiki/Spring-Security)
+7. [International Standards](https://github.com/projeto-final-petshop/documents/wiki/international-standards)
